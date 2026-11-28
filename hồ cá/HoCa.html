@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HO CA VUI NHON</title>
+    <style>
+        .content {
+            position: relative;
+            width: 1000px;        /* Chiều rộng hồ cá */
+            height: 600px;        /* Chiều cao hồ cá */
+            margin: 20px auto;    /* Căn giữa hồ cá ra giữa màn hình */
+            border: 5px solid #0077be; /* Viền khung chữ nhật màu xanh */
+            background-color: #e0f7fa; /* Màu nền nước nhạt (xóa dòng này nếu muốn nền trắng) */
+            overflow: hidden;     /* Giữ cá không bơi tràn ra ngoài khung */
+        }
+
+        .shark{
+            left: 250px; top: 400px;
+            position: absolute;
+            animation-name: Shark;
+            animation-duration: 10s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-play-state: running;
+        }
+        @keyframes Shark{
+            0% {left: 100px;top: 400px;}
+            20% {left: 300px;top: 400px;}
+            40% {left: 500px;top: 300px;}
+            50% {left: 800px;top: 50px;}
+            60% {left: 600px;top: 100px;}
+            80% {left: 500px;top: 200px;}
+            100% {left: 100px;top: 400px; transform: scaleX(-1);}
+        }
+        
+        .turtle {
+            position: absolute;
+            left: 100px;
+            top: 550px;
+            animation: Turtle 20s linear infinite;
+        }
+        @keyframes Turtle {
+            0%   { left: 100px; top: 550px; transform: scaleX(1); }
+            48%  { left: 900px; top: 500px; transform: scaleX(1); }
+            50%  { left: 900px; top: 500px; transform: scaleX(-1); }
+            98%  { left: 100px; top: 550px; transform: scaleX(-1); }
+            100% { left: 100px; top: 550px; transform: scaleX(1); }
+        }
+
+        .goldfish {
+            position: absolute;
+            right: 100px;
+            top: 120px;
+            animation: Goldfish 10s ease-in-out infinite;
+        }
+        @keyframes Goldfish {
+            0%   { left: 850px; top: 120px; transform: scaleX(-1); }
+            25%  { left: 500px; top: 80px;  transform: scaleX(-1); }
+            48%  { left: 150px; top: 150px; transform: scaleX(-1); }
+            50%  { left: 150px; top: 150px; transform: scaleX(1); }
+            75%  { left: 500px; top: 190px; transform: scaleX(1); }
+            98%  { left: 850px; top: 120px; transform: scaleX(1); }
+            100% { left: 850px; top: 120px; transform: scaleX(-1); }
+        }
+        .diver1 {
+            position: absolute;
+            left: 50%;
+            top: 50px;
+            animation: Diver 8s ease-in-out infinite alternate;
+        }
+        @keyframes Diver {
+            0%   { top: 50px;  transform: rotate(5deg); }
+            50%  { top: 300px; transform: rotate(-5deg); }
+            100% { top: 450px; transform: rotate(5deg); }
+        }
+        
+        .diver2 {
+            position: absolute;
+            left: 10%;
+            top: 70px;
+            animation: Diver 8s ease-in-out infinite alternate;
+        }
+        @keyframes Diver {
+            0%   { top: 70px;  transform: rotate(5deg); }
+            80%  { top: 300px; transform: rotate(-5deg); }
+            100% { top: 450px; transform: rotate(5deg); }
+        }
+        
+        .diver3 {
+            position: absolute;
+            left: 80%;
+            top: 50px;
+            animation: Diver 8s ease-in-out infinite alternate;
+        }
+        @keyframes Diver {
+            0%   { top: 50px;  transform: rotate(5deg); }
+            50%  { top: 300px; transform: rotate(-5deg); }
+            100% { top: 450px; transform: rotate(5deg); }
+        }
+        .bubble {
+            position: absolute;
+            bottom: -50px;
+            left: 20%;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            animation: BubbleUp 6s linear infinite;
+        }
+        .bubble:nth-child(2) { left: 45%; width: 20px; height: 20px; animation-duration: 4s; animation-delay: 1s; }
+        .bubble:nth-child(3) { left: 75%; width: 40px; height: 40px; animation-duration: 7s; animation-delay: 2s; }
+
+        @keyframes BubbleUp {
+            0%   { bottom: -50px; opacity: 0; }
+            20%  { opacity: 1; }
+            100% { bottom: 100vh; opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <div class="shark"><img src="../hồ cá/aquarium/shark.png"; width="auto" height="auto"></div>
+        <div class="turtle"><img src="../hồ cá/aquarium/turtle.png"; width="auto" height="auto"></div>
+        <div class="goldfish"><img src="../hồ cá/aquarium/goldFishSchool.png"; width="auto" height="auto"></div>
+        <div class="bubble"><img src="../hồ cá/aquarium/faintSchool.png"; width="auto" height="auto"></div>
+        <div class="diver1"><img src="../hồ cá/aquarium/diver1.png"; width="auto" height="auto"></div>
+        <div class="diver2"><img src="../hồ cá/aquarium/diver2.png"; width="auto" height="auto"></div>
+        <div class="diver3"><img src="../hồ cá/aquarium/diver3.png"; width="auto" height="auto"></div>
+    </div>
+</body>
+</html>
